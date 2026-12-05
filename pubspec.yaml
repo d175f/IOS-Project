@@ -1,0 +1,36 @@
+name: travelbook
+description: "TravelBook - hotel discovery and demo booking app (Flutter + Provider + GoRouter)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+
+  # State management
+  provider: ^6.1.6
+  # Navigation and deep links
+  go_router: ^18.2.1
+  # REST API
+  http: ^1.7.0
+  # Local JSON files on disk
+  path_provider: ^2.1.6
+  # Encrypted storage: Android Keystore / iOS Keychain
+  flutter_secure_storage: ^11.2.0
+  # Date formatting in the booking screens
+  intl: ^0.20.3
+  cryptography: ^2.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
