@@ -1,0 +1,847 @@
+{
+  "destinations": [
+    {
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "latitude": 43.2389,
+      "longitude": 76.8897,
+      "imageUrl": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Astana",
+      "country": "Kazakhstan",
+      "latitude": 51.1282,
+      "longitude": 71.4304,
+      "imageUrl": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Paris",
+      "country": "France",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "latitude": 25.2048,
+      "longitude": 55.2708,
+      "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "imageUrl": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Bali",
+      "country": "Indonesia",
+      "latitude": -8.4095,
+      "longitude": 115.1889,
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Tokyo",
+      "country": "Japan",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Rome",
+      "country": "Italy",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "imageUrl": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "London",
+      "country": "United Kingdom",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "imageUrl": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Barcelona",
+      "country": "Spain",
+      "latitude": 41.3874,
+      "longitude": 2.1686,
+      "imageUrl": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=1200&q=80&auto=format&fit=crop"
+    },
+    {
+      "city": "Madrid",
+      "country": "Spain",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "imageUrl": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1200&q=80&auto=format&fit=crop"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Le Marais Grand Hotel",
+      "city": "Paris",
+      "country": "France",
+      "category": "Luxury",
+      "stars": 4,
+      "rating": 4.7,
+      "reviewCount": 1284,
+      "pricePerNight": 110000,
+      "discountPercent": 0,
+      "latitude": 48.859,
+      "longitude": 2.3622,
+      "address": "12 Rue de Turenne, 75004 Paris",
+      "description": "A calm hotel in a 17th-century townhouse in the heart of Le Marais. Rooms mix original wooden beams with modern design, and the Place des Vosges is a three-minute walk away.",
+      "amenities": [
+        "wifi",
+        "breakfast",
+        "bar",
+        "air_conditioning",
+        "airport_shuttle"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1559508551-44bff1de756b?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 110000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 150000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 210000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Shibuya Sky Tower Hotel",
+      "city": "Tokyo",
+      "country": "Japan",
+      "category": "Business",
+      "stars": 4,
+      "rating": 4.6,
+      "reviewCount": 2310,
+      "pricePerNight": 90000,
+      "discountPercent": 0,
+      "latitude": 35.658,
+      "longitude": 139.7016,
+      "address": "2-24-12 Shibuya, Tokyo",
+      "description": "A high-rise hotel above Shibuya Station with floor-to-ceiling windows, quiet rooms and a 24-hour gym. Ideal for business trips and first-time visitors to Tokyo.",
+      "amenities": [
+        "wifi",
+        "gym",
+        "restaurant",
+        "bar",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1615460549969-36fa19521a4f?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 90000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 125000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 175000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Palm Jumeirah Grand Resort",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "category": "Luxury",
+      "stars": 5,
+      "rating": 4.9,
+      "reviewCount": 3542,
+      "pricePerNight": 240000,
+      "discountPercent": 0,
+      "latitude": 25.1124,
+      "longitude": 55.139,
+      "address": "Crescent Road, Palm Jumeirah, Dubai",
+      "description": "A five-star beachfront resort on the Palm with an infinity pool, private beach, award-winning spa and five restaurants. Every room has a balcony facing the Arabian Gulf.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "spa",
+        "gym",
+        "beach",
+        "restaurant",
+        "bar",
+        "parking",
+        "airport_shuttle",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 240000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 325000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 455000
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bosphorus Pearl Hotel",
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "category": "Business",
+      "stars": 4,
+      "rating": 4.5,
+      "reviewCount": 987,
+      "pricePerNight": 70000,
+      "discountPercent": 10,
+      "latitude": 41.0422,
+      "longitude": 29.0083,
+      "address": "Çırağan Cad. 32, Beşiktaş, Istanbul",
+      "description": "A bright hotel on the European shore of the Bosphorus. Enjoy a Turkish breakfast on the rooftop terrace and reach Taksim and the Old City by tram or ferry.",
+      "amenities": [
+        "wifi",
+        "breakfast",
+        "restaurant",
+        "air_conditioning",
+        "parking"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1455587734955-081b22074882?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 70000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 90000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 130000
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Ubud Jungle Villas",
+      "city": "Bali",
+      "country": "Indonesia",
+      "category": "Resort",
+      "stars": 5,
+      "rating": 4.8,
+      "reviewCount": 1876,
+      "pricePerNight": 130000,
+      "discountPercent": 0,
+      "latitude": -8.5069,
+      "longitude": 115.2625,
+      "address": "Jl. Raya Sanggingan, Ubud, Bali",
+      "description": "Private thatched villas surrounded by rice terraces and tropical forest. Start the morning with yoga, then relax by the lagoon pool or book a Balinese massage.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "spa",
+        "breakfast",
+        "restaurant",
+        "airport_shuttle",
+        "pet_friendly"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 130000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 175000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 245000
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Villa Aurelia Roma",
+      "city": "Rome",
+      "country": "Italy",
+      "category": "Apartment",
+      "stars": 4,
+      "rating": 4.6,
+      "reviewCount": 1142,
+      "pricePerNight": 105000,
+      "discountPercent": 0,
+      "latitude": 41.8986,
+      "longitude": 12.4769,
+      "address": "Via dei Coronari 45, Rome",
+      "description": "An elegant villa-style hotel between Piazza Navona and the Tiber. Classic Italian interiors, a courtyard pool and an espresso bar make it a peaceful base in the historic centre.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "breakfast",
+        "bar",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 105000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 140000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 200000
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Thames View Apartments",
+      "city": "London",
+      "country": "United Kingdom",
+      "category": "Apartment",
+      "stars": 4,
+      "rating": 4.4,
+      "reviewCount": 764,
+      "pricePerNight": 120000,
+      "discountPercent": 0,
+      "latitude": 51.5055,
+      "longitude": -0.0865,
+      "address": "7 More London Place, London",
+      "description": "Spacious serviced apartments with fully equipped kitchens, a few minutes from Tower Bridge and Borough Market. Great for families and longer stays.",
+      "amenities": [
+        "wifi",
+        "kitchen",
+        "gym",
+        "air_conditioning",
+        "pet_friendly"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 3,
+          "sizeM2": 24,
+          "pricePerNight": 120000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 4,
+          "sizeM2": 32,
+          "pricePerNight": 160000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 230000
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Casa Gaudí Suites",
+      "city": "Barcelona",
+      "country": "Spain",
+      "category": "Apartment",
+      "stars": 4,
+      "rating": 4.7,
+      "reviewCount": 1520,
+      "pricePerNight": 100000,
+      "discountPercent": 0,
+      "latitude": 41.3917,
+      "longitude": 2.1649,
+      "address": "Passeig de Gràcia 92, Barcelona",
+      "description": "Modernist suites near Casa Batlló with a rooftop plunge pool and city views. The beach and the Gothic Quarter are a short metro ride away.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "bar",
+        "breakfast",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 100000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 130000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 185000
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Gran Vía Plaza Hotel",
+      "city": "Madrid",
+      "country": "Spain",
+      "category": "Business",
+      "stars": 4,
+      "rating": 4.3,
+      "reviewCount": 1098,
+      "pricePerNight": 80000,
+      "discountPercent": 0,
+      "latitude": 40.4203,
+      "longitude": -3.7058,
+      "address": "Gran Vía 41, Madrid",
+      "description": "A modern business hotel on Gran Vía with a rooftop pool, meeting rooms and fast Wi-Fi. Walk to Puerta del Sol, Prado Museum and the Royal Palace.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "gym",
+        "restaurant",
+        "parking",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 80000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 110000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 155000
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Shymbulak Mountain Lodge",
+      "city": "Almaty",
+      "country": "Kazakhstan",
+      "category": "Resort",
+      "stars": 4,
+      "rating": 4.8,
+      "reviewCount": 842,
+      "pricePerNight": 75000,
+      "discountPercent": 20,
+      "latitude": 43.128,
+      "longitude": 77.08,
+      "address": "Medeu district, Almaty",
+      "description": "A cosy wooden lodge in the Trans-Ili Alatau mountains, 25 minutes from the city centre. Ski in winter, hike in summer and end the day in the panoramic sauna.",
+      "amenities": [
+        "wifi",
+        "spa",
+        "restaurant",
+        "parking",
+        "breakfast",
+        "ski"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1606402179428-a57976d71fa4?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 75000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 100000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 140000
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Astana Skyline Hotel",
+      "city": "Astana",
+      "country": "Kazakhstan",
+      "category": "Business",
+      "stars": 5,
+      "rating": 4.6,
+      "reviewCount": 1310,
+      "pricePerNight": 65000,
+      "discountPercent": 0,
+      "latitude": 51.1282,
+      "longitude": 71.4304,
+      "address": "Kabanbay Batyr Ave 15, Astana",
+      "description": "A contemporary five-star hotel on the Left Bank with views of Baiterek. Glass-walled rooms, an indoor pool and a business lounge for meetings.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "gym",
+        "spa",
+        "restaurant",
+        "parking",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 65000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 90000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 125000
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Nusa Dua Ocean Resort",
+      "city": "Bali",
+      "country": "Indonesia",
+      "category": "Luxury",
+      "stars": 5,
+      "rating": 4.9,
+      "reviewCount": 2754,
+      "pricePerNight": 195000,
+      "discountPercent": 0,
+      "latitude": -8.8008,
+      "longitude": 115.2317,
+      "address": "Kawasan Pariwisata Nusa Dua, Bali",
+      "description": "A clifftop resort with an infinity pool that seems to flow into the Indian Ocean. Private beach access, sunset bar and a spa with traditional treatments.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "spa",
+        "beach",
+        "restaurant",
+        "bar",
+        "airport_shuttle",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1586611292717-f828b167408c?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1600011689032-8b628b8a8747?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 195000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 265000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 370000
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Asakusa Comfort Inn",
+      "city": "Tokyo",
+      "country": "Japan",
+      "category": "Budget",
+      "stars": 3,
+      "rating": 4.2,
+      "reviewCount": 3120,
+      "pricePerNight": 40000,
+      "discountPercent": 0,
+      "latitude": 35.7148,
+      "longitude": 139.7967,
+      "address": "2-3-1 Asakusa, Taito City, Tokyo",
+      "description": "A simple and spotless hotel next to Sensō-ji Temple. Compact rooms, free Wi-Fi and coin laundry make it a smart choice for budget travellers.",
+      "amenities": [
+        "wifi",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 40000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 50000
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Deira Palm Hotel",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "category": "Budget",
+      "stars": 3,
+      "rating": 4.1,
+      "reviewCount": 1456,
+      "pricePerNight": 45000,
+      "discountPercent": 0,
+      "latitude": 25.2697,
+      "longitude": 55.3095,
+      "address": "Al Rigga Road, Deira, Dubai",
+      "description": "Affordable stay near the Gold Souk and Dubai Creek with an outdoor pool and free airport shuttle. Two metro stops from Dubai Airport.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "airport_shuttle",
+        "breakfast",
+        "air_conditioning"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1549294413-26f195200c16?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 45000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 60000
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Costa Brava Cliff Resort",
+      "city": "Barcelona",
+      "country": "Spain",
+      "category": "Resort",
+      "stars": 5,
+      "rating": 4.8,
+      "reviewCount": 968,
+      "pricePerNight": 155000,
+      "discountPercent": 0,
+      "latitude": 41.4036,
+      "longitude": 2.1744,
+      "address": "Carretera de la Costa 8, Barcelona",
+      "description": "A seaside resort on the cliffs with terraced pools, a Mediterranean restaurant and private beach access. Ideal for a relaxing summer escape from the city.",
+      "amenities": [
+        "wifi",
+        "pool",
+        "spa",
+        "beach",
+        "restaurant",
+        "bar",
+        "parking"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=80&auto=format&fit=crop"
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "beds": "1 queen bed",
+          "maxGuests": 2,
+          "sizeM2": 24,
+          "pricePerNight": 155000
+        },
+        {
+          "name": "Deluxe Room",
+          "beds": "1 king bed",
+          "maxGuests": 3,
+          "sizeM2": 32,
+          "pricePerNight": 210000
+        },
+        {
+          "name": "Family Suite",
+          "beds": "1 king + 2 single beds",
+          "maxGuests": 4,
+          "sizeM2": 55,
+          "pricePerNight": 295000
+        }
+      ]
+    }
+  ]
+}
