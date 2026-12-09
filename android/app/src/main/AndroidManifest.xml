@@ -1,6 +1,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- allowBackup=false: Android backup would restore accounts.json after a
+         reinstall, but not the Keystore keys of flutter_secure_storage, so the
+         saved password hashes and PINs could no longer be read. -->
     <application
         android:label="TravelBook"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
