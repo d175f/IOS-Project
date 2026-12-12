@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- REST API (DummyJSON) and hotel photos.
+         Debug builds add this automatically; release builds need it here. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <!-- allowBackup=false: Android backup would restore accounts.json after a
          reinstall, but not the Keystore keys of flutter_secure_storage, so the
          saved password hashes and PINs could no longer be read. -->
