@@ -1,11 +1,15 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../screens/booking_confirmation_screen.dart';
+import '../screens/booking_details_screen.dart';
+import '../screens/booking_screen.dart';
 import '../screens/bookings_screen.dart';
 import '../screens/explore_screen.dart';
 import '../screens/favorites_screen.dart';
 import '../screens/home_screen.dart';
 import '../providers/auth_provider.dart';
+import '../screens/hotel_details_screen.dart';
 import '../screens/login_screen.dart';
 import '../screens/not_found_screen.dart';
 import '../screens/profile_screen.dart';
@@ -83,6 +87,40 @@ class AppRouter {
             _tab('/favorites', const FavoritesScreen()),
             _tab('/bookings', const BookingsScreen()),
             _tab('/profile', const ProfileScreen()),
+          ],
+        ),
+
+        GoRoute(
+          path: '/hotel/:id',
+          parentNavigatorKey: rootKey,
+          builder: (context, state) => HotelDetailsScreen(
+            hotelId: int.tryParse(state.pathParameters['id'] ?? ''),
+            heroTag: state.extra is String ? state.extra! as String : null,
+          ),
+          routes: <RouteBase>[
+            GoRoute(
+              path: 'book',
+              parentNavigatorKey: rootKey,
+              builder: (context, state) => BookingScreen(
+                hotelId: int.tryParse(state.pathParameters['id'] ?? ''),
+              ),
+            ),
+          ],
+        ),
+        GoRoute(
+          path: '/booking/:bookingId',
+          parentNavigatorKey: rootKey,
+          builder: (context, state) => BookingDetailsScreen(
+            bookingId: state.pathParameters['bookingId']!,
+          ),
+          routes: <RouteBase>[
+            GoRoute(
+              path: 'confirmed',
+              parentNavigatorKey: rootKey,
+              builder: (context, state) => BookingConfirmationScreen(
+                bookingId: state.pathParameters['bookingId']!,
+              ),
+            ),
           ],
         ),
       ],
