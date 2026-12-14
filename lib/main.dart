@@ -1,23 +1,32 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'utils/app_theme.dart';
-import 'utils/constants.dart';
+import 'app.dart';
+import 'services/auth_service.dart';
+import 'services/hotel_catalog_service.dart';
+import 'services/json_storage_service.dart';
+import 'services/product_api_service.dart';
+import 'services/secure_pin_service.dart';
 
-void main() {
-  runApp(const TravelBookApp());
-}
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
 
-class TravelBookApp extends StatelessWidget {
-  const TravelBookApp({super.key});
+  final JsonStorageService storage = JsonStorageService();
+  final AuthService authService = AuthService(storage: storage);
+  final HotelCatalog catalog = await HotelCatalogService().load();
 
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: AppConstants.appName,
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
-      home: const Scaffold(body: Center(child: Text(AppConstants.appName))),
-    );
-  }
+  final InitialData initialData = await loadInitialData(
+    storage: storage,
+    authService: authService,
+    catalog: catalog,
+  );
+
+  runApp(
+    TravelBookApp(
+      initialData: initialData,
+      storage: storage,
+      authService: authService,
+      productApi: ProductApiService(),
+      pinService: SecurePinService(),
+    ),
+  );
 }
