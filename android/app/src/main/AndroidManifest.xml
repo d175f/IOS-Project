@@ -34,6 +34,25 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
 
+            <!-- Let Flutter pass incoming links to GoRouter. -->
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="true" />
+
+            <!-- Deep link: travelbook://hotel/12 -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="travelbook" android:host="hotel" />
+            </intent-filter>
+
+            <!-- Deep link from the assignment: narxoz://store/product/12
+                 (only TravelBook registers narxoz://, TripPlanner will not) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="narxoz" android:host="store" />
+            </intent-filter>
         </activity>
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->

@@ -5,6 +5,7 @@ import '../screens/booking_confirmation_screen.dart';
 import '../screens/booking_details_screen.dart';
 import '../screens/booking_screen.dart';
 import '../screens/bookings_screen.dart';
+import '../screens/essentials_screen.dart';
 import '../screens/explore_screen.dart';
 import '../screens/favorites_screen.dart';
 import '../screens/home_screen.dart';
@@ -12,10 +13,12 @@ import '../providers/auth_provider.dart';
 import '../screens/hotel_details_screen.dart';
 import '../screens/login_screen.dart';
 import '../screens/not_found_screen.dart';
+import '../screens/product_details_screen.dart';
 import '../screens/profile_screen.dart';
 import '../screens/register_screen.dart';
 import '../screens/welcome_screen.dart';
 import '../widgets/scaffold_with_nav_bar.dart';
+import 'deep_link.dart';
 
 class AppRouter {
   AppRouter._();
@@ -39,6 +42,9 @@ class AppRouter {
       initialLocation: initialLocation,
       refreshListenable: auth,
       redirect: (BuildContext context, GoRouterState state) {
+        final String? deepLinkPath = deepLinkToPath(state.uri);
+        if (deepLinkPath != null) return deepLinkPath;
+
         final String path = state.uri.path;
         final bool onAuthPage = _authPages.contains(path);
 
@@ -122,6 +128,18 @@ class AppRouter {
               ),
             ),
           ],
+        ),
+        GoRoute(
+          path: '/essentials',
+          parentNavigatorKey: rootKey,
+          builder: (context, state) => const EssentialsScreen(),
+        ),
+        GoRoute(
+          path: '/store/product/:id',
+          parentNavigatorKey: rootKey,
+          builder: (context, state) => ProductDetailsScreen(
+            productId: int.tryParse(state.pathParameters['id'] ?? ''),
+          ),
         ),
       ],
     );
