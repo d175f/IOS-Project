@@ -31,8 +31,37 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+  # Splash screen and launcher icon
+  flutter_native_splash: ^2.4.8
+  flutter_launcher_icons: ^0.14.4
 
 flutter:
   uses-material-design: true
   assets:
     - lib/data/hotels.json
+    - assets/branding/
+
+# Splash screen config: run `dart run flutter_native_splash:create`
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/branding/splash_logo.png
+  color_dark: "#0B1220"
+  image_dark: assets/branding/splash_logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/branding/splash_logo_android12.png
+    icon_background_color: "#FFFFFF"
+    color_dark: "#0B1220"
+    image_dark: assets/branding/splash_logo_android12.png
+    icon_background_color_dark: "#0B1220"
+  web: false
+
+# Launcher icon config: run `dart run flutter_launcher_icons`
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/branding/app_icon.png"
+  adaptive_icon_background: "assets/branding/app_icon_background.png"
+  adaptive_icon_foreground: "assets/branding/app_icon_foreground.png"
+  min_sdk_android: 24
